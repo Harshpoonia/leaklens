@@ -1,12 +1,9 @@
 # LeakLens
 
 [![CI](https://github.com/Harshpoonia/leaklens/actions/workflows/ci.yml/badge.svg)](https://github.com/Harshpoonia/leaklens/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-green)
 
-**Find leaked API keys anywhere in your git history, see exactly when they were
-added and "removed", and learn how to fix them.** Built for students and new developers.
+**Finds API keys buried in your git history, shows when each was added and "removed",
+and explains how to fix the leak.** For students and new developers. Python 3.9+, no dependencies.
 
 > Deleting a key from your code doesn't remove it from git. Anyone can still read
 > old commits, and bots scan public GitHub for keys within minutes.
